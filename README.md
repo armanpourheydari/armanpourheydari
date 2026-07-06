@@ -63,7 +63,7 @@ Worked on a Maze Rescue Robot project involving:
 
 ## 📬 Contact
 
-- **GitHub**: [github.com/your-username](https://github.com/armanpourheydari)  
-- **Email**: arman.pourheydari@gmail.com  
+- **GitHub**: [github.com/armanpourheydari](https://github.com/armanpourheydari)  
+- **Email**: arman.pourheydari@gmail.com
 
 *I’m always open to connecting and learning from others—feel free to reach out!*
